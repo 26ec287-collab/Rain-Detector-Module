@@ -10,6 +10,7 @@ To understand the working principle of a rain sensor.
 To develop a simple and low-cost rain detection system.
 To provide an indication when rain is detected.
 To explore sensor-based automation.
+
 🛠️ Components Used
 Rain Sensor Module
 Arduino Uno (if used)
@@ -24,6 +25,7 @@ The sensor generates an output signal.
 The output is processed by the connected circuit or microcontroller.
 When rain is detected, the LED or buzzer provides an alert.
 The system helps identify rainfall conditions automatically.
+
 🚀 Applications
 Automatic rain detection systems
 Smart agriculture
@@ -31,27 +33,32 @@ Weather monitoring
 Automatic window control
 Smart home automation
 Rain alert systems
+
 🌟 Advantages
 Simple and easy to implement.
 Low-cost electronic project.
 Quick rain detection.
 Useful for automation applications.
 Beginner-friendly ECE project.
+
 📚 Learning Outcomes
 Learned the working of rain sensor modules.
 Gained practical experience in electronic circuit connections.
 Improved knowledge of sensors and automation.
 Developed hands-on project-building skills.
+
 🔮 Future Improvements
 Add IoT connectivity for mobile notifications.
 Display rainfall status on an LCD or OLED.
 Integrate automatic window control.
 Develop a real-time weather monitoring system.
+
 👨‍💻 Project Team
 JAISOORYA S – Team Leader
 DHIVAKAR GK – Team Member
 SELVAKUMAR S – Team Member
 HANISH S – Team Member
+
 🏫 Project Information
 Department: Electronics and Communication Engineering (ECE)
 
